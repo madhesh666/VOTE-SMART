@@ -1,0 +1,5 @@
+{
+  "name": "VoteSmart",
+  "description": "Smart College Election System for CKCET Autonomous",
+  "requestFramePermissions": ["camera"]
+}
